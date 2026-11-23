@@ -10,10 +10,10 @@
       "size": 26110551
     },
     {
-      "path": "mods/architectury-13.0.11-fabric.jar",
-      "url": "https://github.com/christianquispeflores2-cmyk/evento-mods/releases/download/mods/architectury-13.0.11-fabric.jar",
-      "sha256": "ab17d5c7d8d8c93cc713437ed426f0ff0d6f802a48fff0c579a9bd3aaa833efd",
-      "size": 600921
+      "path": "mods/architectury-13.0.12-fabric.jar",
+      "url": "https://github.com/christianquispeflores2-cmyk/evento-mods/releases/download/mods/architectury-13.0.12-fabric.jar",
+      "sha256": "6caac47b3cdae0bcc6ccfbe31dbecc87dab5f43ac461a87f21c63498e8e90ca5",
+      "size": 600949
     },
     {
       "path": "mods/balm-fabric-1.21.1-21.0.63.jar",
@@ -22,16 +22,10 @@
       "size": 809717
     },
     {
-      "path": "mods/BCLibRemastered-30.5.6.jar",
-      "url": "https://github.com/christianquispeflores2-cmyk/evento-mods/releases/download/mods/BCLibRemastered-30.5.6.jar",
-      "sha256": "d3af2962ddcffb72070b3b95bc844afed63f6d81d2230076a2c0e6acce9b2f17",
+      "path": "mods/BCLibRemastered-30.5.7.jar",
+      "url": "https://github.com/christianquispeflores2-cmyk/evento-mods/releases/download/mods/BCLibRemastered-30.5.7.jar",
+      "sha256": "56e68020c1ac3c3175dd0e6e3840e000f37271f27bf5e36370b06b1d3f4e4a17",
       "size": 1627443
-    },
-    {
-      "path": "mods/BetterNetherRemastered-30.5.6.jar",
-      "url": "https://github.com/christianquispeflores2-cmyk/evento-mods/releases/download/mods/BetterNetherRemastered-30.5.6.jar",
-      "sha256": "4f54c502dda2edea50cfd3cfa6696ac8eff8036de85552f8f4853ccff5f60f0c",
-      "size": 23070844
     },
     {
       "path": "mods/cloth-config-15.0.140-fabric.jar",
@@ -46,16 +40,16 @@
       "size": 322504991
     },
     {
-      "path": "mods/entityculling-fabric-1.11.3-mc1.21.1.jar",
-      "url": "https://github.com/christianquispeflores2-cmyk/evento-mods/releases/download/mods/entityculling-fabric-1.11.3-mc1.21.1.jar",
-      "sha256": "9b06f16803071299d1aa2ade4d5539749fdfaddba28b6b9350dac9876eead1a5",
-      "size": 1519243
+      "path": "mods/entityculling-fabric-1.12.1-mc1.21.1.jar",
+      "url": "https://github.com/christianquispeflores2-cmyk/evento-mods/releases/download/mods/entityculling-fabric-1.12.1-mc1.21.1.jar",
+      "sha256": "6633d4bd692ac9bc4db26547abe31004ee06ff7f0fb99dcff60f34cf610e9779",
+      "size": 1533262
     },
     {
-      "path": "mods/fabric-api-0.116.17+1.21.1.jar",
-      "url": "https://github.com/christianquispeflores2-cmyk/evento-mods/releases/download/mods/fabric-api-0.116.17%2B1.21.1.jar",
-      "sha256": "79ac44b40780acbd884b34c50be1e39af682847e5f5cb3b1fddeeaa768dce800",
-      "size": 2452735
+      "path": "mods/fabric-api-0.116.18-1.21.1.jar",
+      "url": "https://github.com/christianquispeflores2-cmyk/evento-mods/releases/download/mods/fabric-api-0.116.18-1.21.1.jar",
+      "sha256": "1cb46442dda6d3be9979a2619610eb1c1f6641cd7ed7cb3eec058589ce9eed46",
+      "size": 2453884
     },
     {
       "path": "mods/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
@@ -82,10 +76,10 @@
       "size": 664463
     },
     {
-      "path": "mods/immersive-hotbar-1.2.2-1.21-1.21.1.jar",
-      "url": "https://github.com/christianquispeflores2-cmyk/evento-mods/releases/download/mods/immersive-hotbar-1.2.2-1.21-1.21.1.jar",
-      "sha256": "d76aa3215ad06c8bbda8a011e482dd7a57ba5c7a0a0f8a1995ec41e39cf53efa",
-      "size": 124688
+      "path": "mods/immersive-hotbar-1.3.0-1.21-1.21.1.jar",
+      "url": "https://github.com/christianquispeflores2-cmyk/evento-mods/releases/download/mods/immersive-hotbar-1.3.0-1.21-1.21.1.jar",
+      "sha256": "117656838d61843d410d26061814936caab5321ef7a6118496956cb6e2ae3b22",
+      "size": 193336
     },
     {
       "path": "mods/immersivedamageindicators-fabric-1.0.0-1.21.1.jar",
@@ -106,6 +100,12 @@
       "size": 211187
     },
     {
+      "path": "mods/KeepTheResourcePack-1.20.3-1.0.jar",
+      "url": "https://github.com/christianquispeflores2-cmyk/evento-mods/releases/download/mods/KeepTheResourcePack-1.20.3-1.0.jar",
+      "sha256": "7c19e2f4ed63a41ce49b9f2bc47cb762b5dae16dcbe1f113fc206f3514b9b65b",
+      "size": 16368
+    },
+    {
       "path": "mods/modernfix-fabric-5.25.1+mc1.21.1.jar",
       "url": "https://github.com/christianquispeflores2-cmyk/evento-mods/releases/download/mods/modernfix-fabric-5.25.1%2Bmc1.21.1.jar",
       "sha256": "3ce5a9ce75066961b7fa5382692bb1387cc3536cc984b064ab7d70b97f3c674c",
@@ -118,10 +118,16 @@
       "size": 1318293
     },
     {
-      "path": "mods/OctoLib-FABRIC-0.6.2+1.21.jar",
-      "url": "https://github.com/christianquispeflores2-cmyk/evento-mods/releases/download/mods/OctoLib-FABRIC-0.6.2%2B1.21.jar",
-      "sha256": "73dc2af050c46a1501421593296570ec6dcb3824927fbff9c44ac032e5548da5",
-      "size": 543254
+      "path": "mods/OctoLib-FABRIC-0.6.3.2-1.21.jar",
+      "url": "https://github.com/christianquispeflores2-cmyk/evento-mods/releases/download/mods/OctoLib-FABRIC-0.6.3.2-1.21.jar",
+      "sha256": "e4745a8a85e204d1a01d7552d81140ab7f4773f67548ef7f9d6b2ceaf6338e87",
+      "size": 544627
+    },
+    {
+      "path": "mods/plasmovoice-fabric-1.21.1-2.1.17.jar",
+      "url": "https://github.com/christianquispeflores2-cmyk/evento-mods/releases/download/mods/plasmovoice-fabric-1.21.1-2.1.17.jar",
+      "sha256": "46e1a4ae51786457712991ba05bf573e2d11331aeadb63b7d108839def022a2b",
+      "size": 12365966
     },
     {
       "path": "mods/prosafio3-menu-1.0.0.jar",
@@ -148,6 +154,18 @@
       "size": 1507756
     },
     {
+      "path": "mods/pv-addon-broadcast-1.1.1.jar",
+      "url": "https://github.com/christianquispeflores2-cmyk/evento-mods/releases/download/mods/pv-addon-broadcast-1.1.1.jar",
+      "sha256": "9f5973d8439466bde4a488345fc324b655b9ec507144aeae85c0bdaefb31e3b6",
+      "size": 60259
+    },
+    {
+      "path": "mods/pv-voice-changer-1.8.0-fabric-1.21.jar",
+      "url": "https://github.com/christianquispeflores2-cmyk/evento-mods/releases/download/mods/pv-voice-changer-1.8.0-fabric-1.21.jar",
+      "sha256": "200ff9ccc8a5aa6d3a752ab68cba04777584a138c96a30f009724e8bb6321e5a",
+      "size": 460751
+    },
+    {
       "path": "mods/refurbished_furniture-fabric-1.21.1-1.0.22.jar",
       "url": "https://github.com/christianquispeflores2-cmyk/evento-mods/releases/download/mods/refurbished_furniture-fabric-1.21.1-1.0.22.jar",
       "sha256": "ccf5a4b585c41b9e629aedceb269e01b7488708f5440351e4a6862903dfe8ef4",
@@ -166,40 +184,28 @@
       "size": 1574609
     },
     {
+      "path": "mods/trafficcraft-fabric-1.21.1-1.1.3.jar",
+      "url": "https://github.com/christianquispeflores2-cmyk/evento-mods/releases/download/mods/trafficcraft-fabric-1.21.1-1.1.3.jar",
+      "sha256": "8ac0ae51ddba8e12d3e77385fcf0c74cc98afb328b10e30d1a91dbd6958fba84",
+      "size": 7009988
+    },
+    {
       "path": "mods/txnilib-fabric-1.0.24-1.21.1.jar",
       "url": "https://github.com/christianquispeflores2-cmyk/evento-mods/releases/download/mods/txnilib-fabric-1.0.24-1.21.1.jar",
       "sha256": "814ea0db4bddf0bbc7beb316490e5f709e067203bbe1b8780ef3b2dde267ccc3",
       "size": 1303092
     },
     {
-      "path": "mods/WorldWeaverRemastered-30.5.6.jar",
-      "url": "https://github.com/christianquispeflores2-cmyk/evento-mods/releases/download/mods/WorldWeaverRemastered-30.5.6.jar",
-      "sha256": "c9798c8dfb32c855630d54fa5428aff9d602b0587cae12ca5cfd12d5818381b3",
-      "size": 2392071
+      "path": "mods/worldedit-mod-7.3.8.jar",
+      "url": "https://github.com/christianquispeflores2-cmyk/evento-mods/releases/download/mods/worldedit-mod-7.3.8.jar",
+      "sha256": "5e7752c97876d87411e3760bcc573cc431f43c453722e6959fa7fe54db1b01ca",
+      "size": 6222854
     },
     {
       "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar",
       "url": "https://github.com/christianquispeflores2-cmyk/evento-mods/releases/download/mods/yet_another_config_lib_v3-3.8.2%2B1.21.1-fabric.jar",
       "sha256": "6ab420b7d1326fc9851b96a8967504bd644da421ed6438ceb9a9d9c993a408b1",
       "size": 1131265
-    },
-    {
-      "path": "mods/YungsApi-1.21.1-Fabric-5.1.9.jar",
-      "url": "https://github.com/christianquispeflores2-cmyk/evento-mods/releases/download/mods/YungsApi-1.21.1-Fabric-5.1.9.jar",
-      "sha256": "cd935a9ba45a51bba370fdf77f83db7450cdc533664a4f3d24f2c56f7460f5f3",
-      "size": 1284146
-    },
-    {
-      "path": "mods/YungsBetterDungeons-1.21.1-Fabric-5.1.4.jar",
-      "url": "https://github.com/christianquispeflores2-cmyk/evento-mods/releases/download/mods/YungsBetterDungeons-1.21.1-Fabric-5.1.4.jar",
-      "sha256": "69fe7d93afa1803d7658df3f861213f8255f68d4e976d66ddce66fba08d120bc",
-      "size": 909660
-    },
-    {
-      "path": "mods/YungsBetterMineshafts-1.21.1-Fabric-5.1.1.jar",
-      "url": "https://github.com/christianquispeflores2-cmyk/evento-mods/releases/download/mods/YungsBetterMineshafts-1.21.1-Fabric-5.1.1.jar",
-      "sha256": "27949f5bae0afeff457711a5b42482be301b76bc8b1136f1120f848489bb5fa6",
-      "size": 615927
     }
   ]
 }

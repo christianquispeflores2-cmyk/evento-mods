@@ -112,6 +112,12 @@
       "size": 154333
     },
     {
+      "path": "mods/prosafiodisfraces-1.2.1.jar",
+      "url": "https://github.com/christianquispeflores2-cmyk/evento-mods/releases/download/mods/prosafiodisfraces-1.2.1.jar",
+      "sha256": "6727a47a021abb89cbf349edd3b7705959219ac5b23e90e27f73016a1384fed4",
+      "size": 61984
+    },
+    {
       "path": "mods/prosafiomuerte-4.0.4.jar",
       "url": "https://github.com/christianquispeflores2-cmyk/evento-mods/releases/download/mods/prosafiomuerte-4.0.4.jar",
       "sha256": "90722070bfb9eeef0fea3be0f4b343c0cdca25ebfa37f7a2ec4ab9a68dd143f9",
